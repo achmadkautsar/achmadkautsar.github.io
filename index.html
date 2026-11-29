@@ -43,6 +43,27 @@
     main { padding:20px 14px; }
     section { padding:22px 18px; }
   }
+  /* tabs, justified */
+  main { max-width:1100px; }
+  section p { text-align:justify; hyphens:auto; overflow-wrap:anywhere; }
+  .js nav { display:none; }
+  .tabs { display:none; }
+  .js .tabs { display:flex; flex-wrap:wrap; gap:6px; position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; margin-bottom:12px; }
+  .tabs button { flex:1 1 auto; font:inherit; font-size:.9rem; padding:8px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--navy); cursor:pointer; transition:.2s; }
+  .tabs button:hover { border-color:var(--accent); transform:translateY(-1px); }
+  .tabs button[aria-selected="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+  section[hidden] { display:none; }
+  .js section { animation:fade .35s ease; }
+  @keyframes fade { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+  .box { transition:.2s; }
+  .box:hover { transform:translateY(-3px); box-shadow:0 8px 18px #12283f1a; }
+  .search { display:block; width:100%; font:inherit; padding:9px 12px; border:1px solid var(--line); border-radius:6px; margin-bottom:6px; }
+  .item[hidden] { display:none; }
+  @media (max-width:800px) { .js .tabs { padding:8px 0; } .tabs button { font-size:.8rem; padding:6px 8px; } }
+  @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+  @media print { section[hidden] { display:block; } .tabs, .search { display:none !important; } }
+  a.title { color:inherit; text-decoration:none; }
+  a.title:hover, a.title:focus { color:var(--accent); text-decoration:underline; }
 </style>
 </head>
 <body>
@@ -68,17 +89,19 @@
 <div class="tags"><span>DHS</span><span>IFLS</span><span>SUSENAS</span><span>Difference-in-Differences</span><span>Propensity Score Matching</span><span>Instrumental Variables</span><span>Logistic and Probit Regression</span><span>Survey-Weighted Analysis</span><span>Stata</span><span>EViews</span><span>Gretl</span><span>SPSS</span><span>CAPI</span><span>LaTeX</span></div>
 </section>
 <section id="publications"><h2>Selected Publications</h2>
-<div class="item"><h3>Secondary Education as a Protective Factor Against Child Marriage in Indonesia: Evidence from the 2012 and 2017 Demographic and Health Surveys</h3><p class="meta">Vulnerable Children and Youth Studies &middot; 2026</p></div>
-<div class="item"><h3>The Missing Middle: Gig Workers and Unequal Access to Social Protection in Indonesia</h3><p class="meta">Jurnal Ketenagakerjaan &middot; 2025</p></div>
-<div class="item"><h3>Marriage and Economic Status as Predictors of Depressed Symptoms</h3><p class="meta">Economics and Finance in Indonesia &middot; 2024</p></div>
-<div class="item"><h3>Analysis of Socio-Economic Status &amp; Demographics on Depression Symptoms in Marriage</h3><p class="meta">Journal of Family Sciences</p></div>
-<div class="item"><h3>Can the Level of Well-Being Buy Happiness?</h3><p class="meta">Jurnal Ekonomi Pembangunan &middot; 2023</p></div>
-<div class="item"><h3>The Probability of Socioeconomic Status and Demographics Effect on Birth Weight Babies</h3><p class="meta">Journal of Family Sciences &middot; 2023</p></div>
-<div class="item"><h3>Analysing Corporate Environmental Performance on Financial Performance: Non-Linear Relationship?</h3><p class="meta">JCLI &middot; 2023</p></div>
-<div class="item"><h3>Effectiveness of P2P Lending and Online Training for Poor Women Microentrepreneurs</h3><p class="meta">World Bank &middot; 2023</p></div>
-<div class="item"><h3>Tuberkulosis di Indonesia: Status Sosial-Ekonomi dan Faktor Lingkungan</h3><p class="meta">JEPI &middot; 2023</p></div>
-<div class="item"><h3>Probabilitas Risiko Penyakit Jantung dan TB Berdasarkan Faktor Sosio-Ekonomi</h3><p class="meta">2022</p></div>
-<div class="item"><h3>Impact IDU's Socioeconomic Status on Potential HIV Infected in Bandung</h3><p class="meta">2016</p></div>
+<input class="search" type="search" placeholder="Search title, journal or year" aria-label="Search publications">
+<p class="meta count" aria-live="polite"></p>
+<div class="item"><h3><a class="title" href="https://www.tandfonline.com/doi/full/10.1080/17450128.2026.2723843" target="_blank" rel="noopener">Secondary Education as a Protective Factor Against Child Marriage in Indonesia: Evidence from the 2012 and 2017 Demographic and Health Surveys</a></h3><p class="meta">Vulnerable Children and Youth Studies &middot; 2026 &middot; <a href="https://www.tandfonline.com/doi/full/10.1080/17450128.2026.2723843" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.47198/jnaker.v20i3.625" target="_blank" rel="noopener">The Missing Middle: Gig Workers and Unequal Access to Social Protection in Indonesia</a></h3><p class="meta">Jurnal Ketenagakerjaan &middot; 2025 &middot; <a href="https://doi.org/10.47198/jnaker.v20i3.625" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.47291/efi.2024.01" target="_blank" rel="noopener">Marriage and Economic Status as Predictors of Depressed Symptoms</a></h3><p class="meta">Economics and Finance in Indonesia &middot; 2024 &middot; <a href="https://doi.org/10.47291/efi.2024.01" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://journal.ipb.ac.id/index.php/jfs/article/view/49895" target="_blank" rel="noopener">Analysis of Socio-Economic Status &amp; Demographics on Depression Symptoms in Marriage</a></h3><p class="meta">Journal of Family Sciences &middot; 2024 &middot; <a href="https://journal.ipb.ac.id/index.php/jfs/article/view/49895" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.55981/jep.2023.1972" target="_blank" rel="noopener">Can the Level of Well-Being Buy Happiness?</a></h3><p class="meta">Jurnal Ekonomi Pembangunan &middot; 2023 &middot; <a href="https://doi.org/10.55981/jep.2023.1972" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.29244/jfs.vi.49894" target="_blank" rel="noopener">The Probability of Socioeconomic Status and Demographics Effect on Birth Weight Babies</a></h3><p class="meta">Journal of Family Sciences &middot; 2023 &middot; <a href="https://doi.org/10.29244/jfs.vi.49894" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.21098/jcli.v2i3.174" target="_blank" rel="noopener">Analysing Corporate Environmental Performance on Financial Performance: Non-Linear Relationship?</a></h3><p class="meta">JCLI &middot; 2023 &middot; <a href="https://doi.org/10.21098/jcli.v2i3.174" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://documents1.worldbank.org/curated/en/099033023070521210/txt/P1738350e0e65c010b0d105c026f5efbfa.txt" target="_blank" rel="noopener">Effectiveness of P2P Lending and Online Training for Poor Women Microentrepreneurs</a></h3><p class="meta">World Bank &middot; 2023 &middot; <a href="https://documents1.worldbank.org/curated/en/099033023070521210/txt/P1738350e0e65c010b0d105c026f5efbfa.txt" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://scholarhub.ui.ac.id/jepi/vol23/iss1/1/" target="_blank" rel="noopener">Tuberkulosis di Indonesia: Status Sosial-Ekonomi dan Faktor Lingkungan</a></h3><p class="meta">JEPI &middot; 2023 &middot; <a href="https://scholarhub.ui.ac.id/jepi/vol23/iss1/1/" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.7454/eki.v7i1.5396" target="_blank" rel="noopener">Probabilitas Risiko Penyakit Jantung dan TB Berdasarkan Faktor Sosio-Ekonomi</a></h3><p class="meta">Jurnal Ekonomi Kesehatan Indonesia &middot; 2022 &middot; <a href="https://doi.org/10.7454/eki.v7i1.5396" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://scholar.google.com/scholar?q=Impact%20IDU%27s%20Socioeconomic%20Status%20on%20Potential%20HIV%20Infected%20in%20Bandung" target="_blank" rel="noopener">Impact IDU's Socioeconomic Status on Potential HIV Infected in Bandung</a></h3><p class="meta">2016 &middot; <a href="https://scholar.google.com/scholar?q=Impact%20IDU%27s%20Socioeconomic%20Status%20on%20Potential%20HIV%20Infected%20in%20Bandung" target="_blank" rel="noopener">Find on Google Scholar &#8599;</a></p></div>
 </section>
 <section id="conferences"><h2>Conference Presentations</h2>
 <div class="item"><h3>Is Lockdown the Best Policy?</h3><p class="meta">1st International Conference on Political, Social &amp; Humanities &middot; 2020</p></div>
@@ -107,10 +130,71 @@
 </section>
 <section id="contact"><h2>Contact</h2>
 <p>I welcome research collaboration and academic enquiries.</p>
-<p>Email: <a href="mailto:kautsarachmad@gmail.com">kautsarachmad@gmail.com</a></p>
+<p>Work email: <a href="mailto:achmad.kautsar@universitaspertamina.ac.id">achmad.kautsar@universitaspertamina.ac.id</a></p>
+<p>Personal email: <a href="mailto:kautsarachmad@gmail.com">kautsarachmad@gmail.com</a></p>
 </section>
 <footer>&copy; 2026 Achmad Kautsar</footer>
 </main>
 </div>
+<script>
+(function () {
+  var main = document.querySelector('main');
+  var sections = Array.from(main.querySelectorAll('section'));
+  var links = Array.from(document.querySelectorAll('nav a'));
+  var bar = document.createElement('div');
+  bar.className = 'tabs';
+  bar.setAttribute('role', 'tablist');
+  var tabs = links.map(function (a) {
+    var id = a.getAttribute('href').slice(1);
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.id = 'tab-' + id;
+    b.textContent = a.textContent;
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-controls', id);
+    b.onclick = function () { show(id); history.replaceState(null, '', '#' + id); };
+    bar.appendChild(b);
+    return b;
+  });
+  main.insertBefore(bar, main.firstChild);
+  sections.forEach(function (s) {
+    s.setAttribute('role', 'tabpanel');
+    s.setAttribute('aria-labelledby', 'tab-' + s.id);
+  });
+  function show(id) {
+    if (!sections.some(function (s) { return s.id === id; })) id = 'about';
+    sections.forEach(function (s) { s.hidden = s.id !== id; });
+    tabs.forEach(function (b) {
+      var on = b.id === 'tab-' + id;
+      b.setAttribute('aria-selected', on);
+      b.tabIndex = on ? 0 : -1;
+    });
+  }
+  bar.addEventListener('keydown', function (e) {
+    var step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!step) return;
+    var i = (tabs.indexOf(document.activeElement) + step + tabs.length) % tabs.length;
+    tabs[i].focus();
+    tabs[i].click();
+  });
+  window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
+  document.documentElement.classList.add('js');
+  show(location.hash.slice(1));
+
+  var box = document.querySelector('.search');
+  var items = Array.from(document.querySelectorAll('#publications .item'));
+  var count = document.querySelector('.count');
+  function filter() {
+    var q = box.value.trim().toLowerCase(), n = 0;
+    items.forEach(function (it) {
+      it.hidden = it.textContent.toLowerCase().indexOf(q) === -1;
+      if (!it.hidden) n++;
+    });
+    count.textContent = 'Showing ' + n + ' of ' + items.length;
+  }
+  box.addEventListener('input', filter);
+  filter();
+})();
+</script>
 </body>
 </html>
