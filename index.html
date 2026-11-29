@@ -13,8 +13,6 @@
   a { color:var(--accent); }
   .layout { display:grid; grid-template-columns:300px 1fr; min-height:100vh; }
   aside { background:var(--navy); color:#dfe6ee; padding:40px 28px; position:sticky; top:0; height:100vh; overflow-y:auto; text-align:center; }
-  .photo { width:140px; height:140px; margin:0 auto 18px; border-radius:50%; border:3px solid var(--gold); overflow:hidden; display:grid; place-items:center; font:2.4rem Georgia,serif; color:var(--gold); position:relative; }
-  .photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
   aside h1 { font:1.6rem/1.3 Georgia,serif; color:#fff; }
   aside p { font-size:.9rem; margin-top:8px; }
   nav { margin:28px 0; border-top:1px solid #ffffff22; border-bottom:1px solid #ffffff22; padding:14px 0; }
@@ -43,7 +41,6 @@
     main { padding:20px 14px; }
     section { padding:22px 18px; }
   }
-  /* tabs, justified */
   main { max-width:1100px; }
   section p { text-align:justify; hyphens:auto; overflow-wrap:anywhere; }
   .js nav { display:none; }
@@ -69,12 +66,16 @@
   .box p + p { margin-top:8px; }
   .box p { text-align:left; }
   aside .links { margin-top:22px; }
+  .stats { list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:20px; }
+  .stats li { text-align:center; padding:12px 6px; background:var(--bg); border-radius:8px; }
+  .stats strong { display:block; font:1.7rem Georgia,serif; color:var(--accent); }
+  .stats span { display:block; font-size:.8rem; line-height:1.4; color:var(--muted); }
+  @media (max-width:600px) { .stats { grid-template-columns:repeat(2,1fr); } }
 </style>
 </head>
 <body>
 <div class="layout">
   <aside>
-    <div class="photo">AK</div>
     <h1>Achmad Kautsar</h1>
     <p>Health Economist &middot; Lecturer &middot; Researcher<br>Universitas Pertamina, Jakarta<br>PhD Student, Kasetsart University</p>
     <nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#conferences">Conferences</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></nav>
@@ -83,9 +84,11 @@
 
   <main>
 <section id="about"><h2>About</h2>
+<ul class="stats"><li><strong>10+</strong><span>years in research</span></li><li><strong>12</strong><span>publications and reports</span></li><li><strong>6</strong><span>conference presentations</span></li><li><strong>4</strong><span>international organisations</span></li></ul>
 <p class="lead">I am a health economist. For over ten years I have used survey data to study health and social policy in Indonesia.</p>
 <p>I teach economics at Universitas Pertamina in Jakarta and study for a PhD in Agricultural and Resource Economics at Kasetsart University, Thailand. I have worked on projects with WHO, UNICEF, the World Bank and UNDP. I founded Diskusi Ekonomi Terkini (DIET), a non-profit where the public can learn Stata, LaTeX and survey data analysis.</p>
 <h3 class="sub">Selected findings</h3><div class="grid"><div class="box"><h3>Marriage and depression</h3><p>With IFLS-5 data and propensity score matching, my co-authors and I estimate that married people report 6% fewer depressive symptoms.</p><p><a href="https://doi.org/10.47291/efi.2024.01" target="_blank" rel="noopener">Read paper &#8599;</a></p></div><div class="box"><h3>Agricultural e-commerce</h3><p>We mapped 820 Scopus and Web of Science publications and identified blockchain, IoT and AI as drivers of supply chain efficiency after 2020.</p><p><a href="https://www.sciencedirect.com/science/article/pii/S2590291126007424" target="_blank" rel="noopener">Read paper &#8599;</a></p></div></div>
+<h3 class="sub">Experience highlights</h3><div class="item"><h3>Technical Expert, UNDP Indonesia</h3><p class="meta">2024 to 2025. Roadmap for Refuse Derived Fuel and national policy gap analysis.</p></div><div class="item"><h3>Research Analyst, World Bank Indonesia</h3><p class="meta">2021 to 2023. Social Protection and Jobs: survey design, data analysis and report co-authorship.</p></div><div class="item"><h3>Best Lecturer, Faculty of Economics and Business</h3><p class="meta">Universitas Pertamina, 2020.</p></div>
 </section>
 <section id="research"><h2>Research</h2>
 <div class="grid">
@@ -95,23 +98,24 @@
 </div>
 <div class="tags"><span>DHS, IFLS, SUSENAS</span><span>Difference-in-Differences</span><span>Propensity Score Matching</span><span>Instrumental Variables</span><span>Survey-Weighted Regression</span><span>Stata</span></div>
 </section>
-<section id="publications"><h2>Selected Publications</h2>
+<section id="publications"><h2>Publications and Reports</h2>
 <input class="search" type="search" placeholder="Search title, journal or year" aria-label="Search publications">
 <p class="meta count" aria-live="polite"></p>
 <div class="item"><h3><a class="title" href="https://www.sciencedirect.com/science/article/pii/S2590291126007424" target="_blank" rel="noopener">Agricultural e-commerce insights: Bibliometric analysis of innovations and supply chain effectiveness</a></h3><p class="meta authors">Agus Hadiarto, Endang S. Soesilowati, Adnan Adnan, Nurlia Listiani, E.T. Yuniarsih, <strong>Achmad Kautsar</strong>, Esta Lestari, Feriansyah Feriansyah, Ikval Suardi</p><p class="meta">Social Sciences &amp; Humanities Open &middot; Vol. 14, 103177 &middot; 2026 &middot; <a href="https://www.sciencedirect.com/science/article/pii/S2590291126007424" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
 <div class="item"><h3><a class="title" href="https://www.tandfonline.com/doi/full/10.1080/17450128.2026.2723843" target="_blank" rel="noopener">Secondary Education as a Protective Factor Against Child Marriage in Indonesia: Evidence from the 2012 and 2017 Demographic and Health Surveys</a></h3><p class="meta authors"><strong>Achmad Kautsar</strong>, Grace Wulandari, Ni Putu Mia Tarani, Dini Widiani</p><p class="meta">Vulnerable Children and Youth Studies &middot; 2026 &middot; <a href="https://www.tandfonline.com/doi/full/10.1080/17450128.2026.2723843" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
 <div class="item"><h3><a class="title" href="https://doi.org/10.47198/jnaker.v20i3.625" target="_blank" rel="noopener">The Missing Middle: Gig Workers and Unequal Access to Social Protection in Indonesia</a></h3><p class="meta authors"><strong>Achmad Kautsar</strong>, Annisa Dwi Noviani, Nasywa Nayifa Salsabila, Latifa Azzahra Putri</p><p class="meta">Jurnal Ketenagakerjaan &middot; 2025 &middot; <a href="https://doi.org/10.47198/jnaker.v20i3.625" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
 <div class="item"><h3><a class="title" href="https://doi.org/10.47291/efi.2024.01" target="_blank" rel="noopener">Marriage and Economic Status as Predictors of Depressed Symptoms</a></h3><p class="meta authors"><strong>Achmad Kautsar</strong>, Dini Widiani, Ni Putu Mia Tarani, Grace Wulandari, Adiatma Y. M. Siregar</p><p class="meta">Economics and Finance in Indonesia &middot; 2024 &middot; <a href="https://doi.org/10.47291/efi.2024.01" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
-<div class="item"><h3><a class="title" href="https://journal.ipb.ac.id/index.php/jfs/article/view/49895" target="_blank" rel="noopener">Analysis of Socio-Economic Status &amp; Demographics on Depression Symptoms in Marriage</a></h3><p class="meta">Journal of Family Sciences &middot; 2024 &middot; <a href="https://journal.ipb.ac.id/index.php/jfs/article/view/49895" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
-<div class="item"><h3><a class="title" href="https://doi.org/10.55981/jep.2023.1972" target="_blank" rel="noopener">Can the Level of Well-Being Buy Happiness?</a></h3><p class="meta authors">Grace Wulandari, <strong>Achmad Kautsar</strong>, Ikval Suardi, Felix Wisnu Handoyo</p><p class="meta">Jurnal Ekonomi Pembangunan &middot; 2023 &middot; <a href="https://doi.org/10.55981/jep.2023.1972" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://journal.ipb.ac.id/index.php/jfs/article/view/49895" target="_blank" rel="noopener">Analysis of the Influence of Socio-Economic Status and Demographics on Depression Symptoms in Marriage</a></h3><p class="meta">Journal of Family Sciences &middot; 2024 &middot; <a href="https://journal.ipb.ac.id/index.php/jfs/article/view/49895" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.55981/jep.2023.1972" target="_blank" rel="noopener">Can the Level of Well-Being Buy Happiness?</a></h3><p class="meta authors">Grace Wulandari, <strong>Achmad Kautsar</strong>, Ikval Suardi, Felix Wisnu Handoyo</p><p class="meta">Jurnal Ekonomi dan Pembangunan &middot; 2023 &middot; <a href="https://doi.org/10.55981/jep.2023.1972" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
 <div class="item"><h3><a class="title" href="https://doi.org/10.29244/jfs.vi.49894" target="_blank" rel="noopener">The Probability of Socioeconomic Status and Demographics Effect on Birth Weight Babies</a></h3><p class="meta authors">Dini Widiani, <strong>Achmad Kautsar</strong></p><p class="meta">Journal of Family Sciences &middot; 2023 &middot; <a href="https://doi.org/10.29244/jfs.vi.49894" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
-<div class="item"><h3><a class="title" href="https://doi.org/10.21098/jcli.v2i3.174" target="_blank" rel="noopener">Analysing Corporate Environmental Performance on Financial Performance: Non-Linear Relationship?</a></h3><p class="meta authors">Qori'atul Septiavin, Feriansyah, Rico Ricardo, <strong>Achmad Kautsar</strong>, Eka Puspitawati, Syifa Salsabila</p><p class="meta">JCLI &middot; 2023 &middot; <a href="https://doi.org/10.21098/jcli.v2i3.174" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
-<div class="item"><h3><a class="title" href="https://documents1.worldbank.org/curated/en/099033023070521210/txt/P1738350e0e65c010b0d105c026f5efbfa.txt" target="_blank" rel="noopener">Effectiveness of P2P Lending and Online Training for Poor Women Microentrepreneurs</a></h3><p class="meta">World Bank &middot; 2023 &middot; <a href="https://documents1.worldbank.org/curated/en/099033023070521210/txt/P1738350e0e65c010b0d105c026f5efbfa.txt" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
-<div class="item"><h3><a class="title" href="https://scholarhub.ui.ac.id/jepi/vol23/iss1/1/" target="_blank" rel="noopener">Tuberkulosis di Indonesia: Status Sosial-Ekonomi dan Faktor Lingkungan</a></h3><p class="meta authors">Amalia Kusumaningrum, Grace Wulandari, <strong>Achmad Kautsar</strong></p><p class="meta">JEPI &middot; 2023 &middot; <a href="https://scholarhub.ui.ac.id/jepi/vol23/iss1/1/" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
-<div class="item"><h3><a class="title" href="https://doi.org/10.7454/eki.v7i1.5396" target="_blank" rel="noopener">Probabilitas Risiko Penyakit Jantung dan TB Berdasarkan Faktor Sosio-Ekonomi</a></h3><p class="meta authors">Ni Putu Mia Tarani, <strong>Achmad Kautsar</strong></p><p class="meta">Jurnal Ekonomi Kesehatan Indonesia &middot; 2022 &middot; <a href="https://doi.org/10.7454/eki.v7i1.5396" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.21098/jcli.v2i3.174" target="_blank" rel="noopener">Analysing the Effect of Corporate Environmental Performance on Corporate Financial Performance: Does a Nonlinear Relationship Occur?</a></h3><p class="meta authors">Qori'atul Septiavin, Feriansyah, Rico Ricardo, <strong>Achmad Kautsar</strong>, Eka Puspitawati, Syifa Salsabila</p><p class="meta">Journal of Central Banking Law and Institutions &middot; 2023 &middot; <a href="https://doi.org/10.21098/jcli.v2i3.174" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://documents1.worldbank.org/curated/en/099033023070521210/txt/P1738350e0e65c010b0d105c026f5efbfa.txt" target="_blank" rel="noopener">Effectiveness of Financial Technology Peer-to-Peer Lending and Online Business Training for Poor Women Micro-entrepreneurs: Lessons Learned from a Pilot in Indonesia</a></h3><p class="meta">World Bank &middot; 2023 &middot; <a href="https://documents1.worldbank.org/curated/en/099033023070521210/txt/P1738350e0e65c010b0d105c026f5efbfa.txt" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://scholarhub.ui.ac.id/jepi/vol23/iss1/1/" target="_blank" rel="noopener">Tuberkulosis di Indonesia: Apakah Status Sosial-Ekonomi dan Faktor Lingkungan Penting?</a></h3><p class="meta authors">Amalia Kusumaningrum, Grace Wulandari, <strong>Achmad Kautsar</strong></p><p class="meta">Jurnal Ekonomi dan Pembangunan Indonesia &middot; 2023 &middot; <a href="https://scholarhub.ui.ac.id/jepi/vol23/iss1/1/" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
+<div class="item"><h3><a class="title" href="https://doi.org/10.7454/eki.v7i1.5396" target="_blank" rel="noopener">Probabilitas Risiko Terkena Penyakit Jantung dan TB Berdasarkan Faktor Sosio-Ekonomi dan Demografi</a></h3><p class="meta authors">Ni Putu Mia Tarani, <strong>Achmad Kautsar</strong></p><p class="meta">Jurnal Ekonomi Kesehatan Indonesia &middot; 2022 &middot; <a href="https://doi.org/10.7454/eki.v7i1.5396" target="_blank" rel="noopener">Read paper &#8599;</a></p></div>
 <div class="item"><h3><a class="title" href="https://scholar.google.com/scholar?q=Impact%20IDU%27s%20Socioeconomic%20Status%20on%20Potential%20HIV%20Infected%20in%20Bandung" target="_blank" rel="noopener">Impact IDU's Socioeconomic Status on Potential HIV Infected in Bandung</a></h3><p class="meta">2016 &middot; <a href="https://scholar.google.com/scholar?q=Impact%20IDU%27s%20Socioeconomic%20Status%20on%20Potential%20HIV%20Infected%20in%20Bandung" target="_blank" rel="noopener">Find on Google Scholar &#8599;</a></p></div>
 </section>
 <section id="conferences"><h2>Conference Presentations</h2>
+<div class="item"><h3>Climate Variability, Food Security, and Stunting: A Spatial Analysis</h3><p class="meta">ASAE International Conference &middot; 2026</p></div>
 <div class="item"><h3>Is Lockdown the Best Policy?</h3><p class="meta">1st International Conference on Political, Social &amp; Humanities &middot; 2020</p></div>
 <div class="item"><h3>Impact of Workers Status on Job Satisfaction</h3><p class="meta">4th Asia Pacific Conference on Contemporary Research, Bali &middot; 2018</p></div>
 <div class="item"><h3>Does Marriage Increase Depression? Evidence from Indonesia</h3><p class="meta">32nd EBES Conference, Madrid &middot; 2017</p></div>
@@ -119,17 +123,17 @@
 <div class="item"><h3>Morningness vs Eveningness: Who Performs Better?</h3><p class="meta">International Congress on Regional Economic Development</p></div>
 </section>
 <section id="experience"><h2>Experience</h2>
-<div class="item"><h3>Technical Expert, UNDP Indonesia</h3><p class="meta">Dec 2024 &ndash; Jul 2025 &middot; Roadmap for Refuse Derived Fuel in Indonesia and national policy gap analysis</p></div>
-<div class="item"><h3>Research Analyst, World Bank Indonesia</h3><p class="meta">Sep 2021 &ndash; 2023 &middot; Social Protection and Jobs: CAPI questionnaire design, data analysis, report co-authorship</p></div>
 <div class="item"><h3>Lecturer, Universitas Pertamina</h3><p class="meta">Mar 2016 &ndash; present &middot; Curriculum Development Team; Best Lecturer, Faculty of Economics and Business (2020)</p></div>
 <div class="item"><h3>Founder, Diskusi Ekonomi Terkini (DIET)</h3><p class="meta">Aug 2020 &ndash; present</p></div>
 <div class="item"><h3>Content Writer, Pikiran Rakyat</h3><p class="meta">Sep 2021 &ndash; present</p></div>
+<div class="item"><h3>Technical Expert, UNDP Indonesia</h3><p class="meta">Dec 2024 &ndash; Jul 2025 &middot; Roadmap for Refuse Derived Fuel in Indonesia and national policy gap analysis</p></div>
+<div class="item"><h3>Research Analyst, World Bank Indonesia</h3><p class="meta">Sep 2021 &ndash; 2023 &middot; Social Protection and Jobs: CAPI questionnaire design, data analysis, report co-authorship</p></div>
 <div class="item"><h3>Manager, Law, Governance &amp; Archive, Universitas Pertamina</h3><p class="meta">Aug 2018 &ndash; Aug 2019</p></div>
 <div class="item"><h3>Research Assistant, multiple projects</h3><p class="meta">2014 &ndash; 2018 &middot; Including UNICEF Cost of Not Breastfeeding and WHO HIV Test &amp; Treat</p></div>
 <div class="item"><h3>Lecturer and Lab Assistant, Universitas Padjadjaran</h3><p class="meta">2014 &ndash; 2016</p></div>
 </section>
 <section id="education"><h2>Education</h2>
-<div class="item"><h3>PhD student, Agricultural and Resource Economics</h3><p class="meta">Kasetsart University &middot; 2026 &ndash; present</p></div>
+<div class="item"><h3>PhD Student, Agricultural and Resource Economics</h3><p class="meta">Kasetsart University &middot; 2026 &ndash; present</p></div>
 <div class="item"><h3>M.Si. Economics (Health Economics)</h3><p class="meta">Universitas Padjadjaran &middot; 2013 &ndash; 2015 &middot; Beasiswa Unggulan Scholar</p></div>
 <div class="item"><h3>S.E. Economics, Cum Laude</h3><p class="meta">Universitas Padjadjaran &middot; 2008 &ndash; 2012</p></div>
 </section>
@@ -141,7 +145,6 @@
 <p>Work email: <a href="mailto:achmad.kautsar@universitaspertamina.ac.id">achmad.kautsar@universitaspertamina.ac.id</a></p>
 <p>Personal email: <a href="mailto:kautsarachmad@gmail.com">kautsarachmad@gmail.com</a></p>
 </section>
-<footer>&copy; 2026 Achmad Kautsar</footer>
 </main>
 </div>
 <script>
